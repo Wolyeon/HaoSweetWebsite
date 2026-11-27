@@ -1,0 +1,64 @@
+<header class="Header">
+
+    <!-- Logo and Mobile Menu Button -->
+    <div class="header-top">
+
+        <button
+            type="button"
+            class="hamburger-menu"
+            (click)="toggleMenu()"
+            [attr.aria-expanded]="isMenuOpen"
+            aria-label="Toggle navigation"
+            aria-controls="mobile-navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <a routerLink="/" class="Icon">
+            <img src="cakegif.gif" alt="HaoSweet Logo">
+        </a>
+
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="desktop-menu">
+
+        <a routerLink="/">Home</a>
+
+        <a routerLink="/seasonal">Seasonal Specials</a>
+
+        <a routerLink="/specialorder">Special Order</a>
+
+        <a routerLink="/faq">FAQ</a>
+
+    </nav>
+
+    <!-- Mobile Navigation -->
+    @if (isMenuOpen) {
+
+        <nav class="mobile-menu" id="mobile-navigation">
+
+            <a routerLink="/" (click)="closeMenu()">
+                Home
+            </a>
+
+            <a routerLink="/seasonal" (click)="closeMenu()">
+                Seasonal Specials
+            </a>
+
+            <a routerLink="/specialorder" (click)="closeMenu()">
+                Special Order
+            </a>
+
+            <a routerLink="/faq" (click)="closeMenu()">
+                FAQ
+            </a>
+
+        </nav>
+
+    }
+
+</header>

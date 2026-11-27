@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { HomeComponent } from './home.component';
+import { HomeComponent } from './home/home.component';
 import { OrderComponent } from './order/ordermenu.component';
 import { FaqComponent } from './faq/faq.component';
 import { TartMenuComponent } from './tartmenu.component';

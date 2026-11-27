@@ -1,0 +1,130 @@
+/* ==============================
+   Common Header
+============================== */
+
+.Header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border-bottom: 3px solid white;
+    padding: 15px 0;
+    box-sizing: border-box;
+}
+
+.header-top {
+    display: grid;
+    grid-template-columns: 48px 1fr 48px;
+    align-items: center;
+    width: 100%;
+}
+
+.Icon {
+    grid-column: 2;
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    justify-self: center;
+}
+
+.Icon img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* ==============================
+   Desktop Navigation
+============================== */
+
+.desktop-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 15px;
+}
+
+.desktop-menu a {
+    text-decoration: none;
+    color: #756543;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.desktop-menu a:hover {
+    opacity: 0.6;
+}
+
+
+/* ==============================
+   Mobile Navigation
+============================== */
+
+.hamburger-menu {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.hamburger-menu span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    margin: 5px 0;
+    background-color: #756543;
+    border-radius: 2px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+
+/* ==============================
+   Mobile Screen
+============================== */
+
+@media screen and (max-width: 768px) {
+
+    .Header {
+        padding: 5px 0;
+    }
+
+    .Icon {
+        max-width: 280px;
+    }
+
+    .desktop-menu {
+        display: none;
+    }
+
+    .hamburger-menu {
+        display: block;
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .mobile-menu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .mobile-menu a {
+        display: block;
+        padding: 15px 25px;
+        text-align: left;
+        text-decoration: none;
+        color: #756543;
+        font-size: 16px;
+    }
+
+    .mobile-menu a:hover {
+        background-color: #f5f2eb;
+    }
+}
